@@ -12,8 +12,8 @@
 - Explainer (English): [explainer.en.md](explainer.en.md)
 - Q&A（日本語）: [QA.ja.md](QA.ja.md)
 - Q&A (English): [QA.en.md](QA.en.md)
-- [BYOK_APP_EXAMPLES.md](BYOK_APP_EXAMPLES.md): BYOK を扱う既存アプリ 10 件の調査（公式情報に基づく）
-- [PROVIDER_CORS_SURVEY.md](PROVIDER_CORS_SURVEY.md): 主要 LLM API プロバイダのブラウザ直接呼び出し（CORS）対応の実測調査
+- [BYOK_APP_EXAMPLES.md](BYOK_APP_EXAMPLES.md): BYOK を扱う既存アプリ 10 件の調査（公式情報に基づく。本文は日本語、冒頭に英語要約）
+- [PROVIDER_CORS_SURVEY.md](PROVIDER_CORS_SURVEY.md): 主要 LLM API プロバイダのブラウザ直接呼び出し（CORS）対応の実測調査（本文は日本語、冒頭に英語要約）
 
 ## Background
 
