@@ -1,5 +1,16 @@
 # 主要 LLM API プロバイダのブラウザ直接呼び出し（CORS）対応調査
 
+> **English summary:** A measurement survey (2026-11-30) of whether six
+> major LLM API providers (OpenAI, Anthropic, Google Gemini, Mistral,
+> Cohere, Groq) can be called directly from the browser at the CORS
+> layer, supporting the
+> [Browser-Mediated API Credentials explainer](explainer.en.md). All six
+> returned CORS allow headers on preflight and unauthenticated error
+> responses (Anthropic requires the
+> `anthropic-dangerous-direct-browser-access: true` header); successful
+> authenticated calls (200 responses, SSE streaming) were not verified.
+> The main body of this document is in Japanese.
+
 - 作成日: 2026-11-30
 - 目的: Explainer「Browser-Mediated API Credentials」（`explainer.ja.md`）の
   証拠資料。主要 LLM API プロバイダについて、ブラウザから直接呼び出す
