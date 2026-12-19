@@ -1,5 +1,14 @@
 # BYOK アプリ実例集（Mederium 以外）
 
+> **English summary:** A survey (2026-11-30) of 10 real-world BYOK
+> (bring-your-own-key) apps, based on primary sources, supporting the
+> [Browser-Mediated API Credentials explainer](explainer.en.md). Seven
+> apps store the user's key in the browser or on the user's device
+> (three of them purely browser-based: TypingMind, big-AGI,
+> BetterChatGPT); big-AGI's official documentation explicitly states
+> that keys are stored in plaintext in local storage. The main body of
+> this document is in Japanese.
+
 - 目的: Explainer「Browser-Mediated API Credentials」（`explainer.ja.md`）の裏付けとして、利用者が自分の API キーを持ち込む（BYOK）Web アプリ／ブラウザで動くアプリの実例を集めたもの。
 - 調査日: 2026-11-30
 - 方針: 各実例は公式ドキュメント・公式サイト・公式リポジトリ等の一次情報で「自分の API キーが使えること」と「キーの保存場所・経由方式」を確認し、出典 URL を付けた。一次情報で確認できない点は「未確認」と明記し、断定していない。
