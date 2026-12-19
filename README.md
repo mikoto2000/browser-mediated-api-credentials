@@ -9,7 +9,7 @@
 ## Documents
 
 - Explainer（日本語）: [explainer.ja.md](explainer.ja.md)
-- Explainer (English): *coming soon*
+- Explainer (English): [explainer.en.md](explainer.en.md)
 - [BYOK_APP_EXAMPLES.md](BYOK_APP_EXAMPLES.md): BYOK を扱う既存アプリ 10 件の調査（公式情報に基づく）
 - [PROVIDER_CORS_SURVEY.md](PROVIDER_CORS_SURVEY.md): 主要 LLM API プロバイダのブラウザ直接呼び出し（CORS）対応の実測調査
 
